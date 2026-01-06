@@ -1,0 +1,50 @@
+# --- Dependencies ---
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+# (Keep package-lock.json if you use npm, otherwise ignore it)
+
+# --- Build Outputs (Backend & Frontend) ---
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+
+# --- Environment Variables (CRITICAL) ---
+.env
+.env.*
+!.env.example
+*.env
+
+# --- IDEs & OS Files ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# --- Testing & Coverage ---
+coverage/
+.nyc_output/
+
+# --- NestJS Specific (Backend) ---
+# If you generate prisma client into a custom folder:
+/backend/generated/prisma
+
+# --- Vite/React Specific (Frontend) ---
+.vite/
+*.local
+
+# --- Docker ---
+docker-compose.override.yml
